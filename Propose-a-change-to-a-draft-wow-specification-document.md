@@ -4,7 +4,10 @@ GitHub is used to develop the specification(s) using the following process:
 * The **"master"** branch is the **editors'** draft.
 
 * To propose a change, edit the AsciiDoc files for the draft document in a branch of the master branch.
-  * the files of the master branch are at https://github.com/opengeospatial/weather-on-the-web/tree/master/core.
+  * the files of the master branch are structured so that each deliverable has its own folder:
+    * [Use Cases](https://github.com/opengeospatial/weather-on-the-web/tree/master/use-cases)
+    * [Business Case](https://github.com/opengeospatial/weather-on-the-web/tree/master/business-case)
+    * [Core Specification](https://github.com/opengeospatial/weather-on-the-web/tree/master/Specification)
   * If you want to propose multiple changes, use separate branches so that the working group can discuss and accept or reject changes individually.
 * Commit the changes to a branch on GitHub.
 * Create a pull request for the branch and submit it.
