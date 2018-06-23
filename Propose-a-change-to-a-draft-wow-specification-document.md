@@ -10,8 +10,12 @@ GitHub is used to develop the specification(s) using the following process:
     * [Core Specification](https://github.com/opengeospatial/weather-on-the-web/tree/master/Specification)
   * If you want to propose multiple changes, use separate branches so that the working group can discuss and accept or reject changes individually.
 * Commit the changes to a branch on GitHub.
-* Create a pull request for the branch and submit it.
-* The working group will discuss pull requests and approved pull requests will be merged by the editors. The editors will also regenerate the HTML document to keep the AsciiDoc and HTML versions of the editors' draft in sync.
+* Create a pull request for the branch and submit it. 
+
+**Note:** The pull request template specifies the need to include an informative **_Description_** and **_Change Type_** (use [x] to select). Please also set the reviewer to: **weather-on-the-web_project_team** and finally select an appropriate label.
+
+
+* The sub group will discuss pull requests and approved pull requests will be merged by the editors. The editors will also regenerate the HTML document to keep the AsciiDoc and HTML versions of the editors' draft in sync.
 
 # How to submit pull requests
 This assumes that you are familiar with git and GitHub. GitHub offers training courses, for example, Introduction to GitHub.
