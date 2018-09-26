@@ -15,7 +15,13 @@ GitHub is used to develop the specification(s) using the following process:
 **Note:** The pull request template specifies the need to include an informative **_Description_** and **_Change Type_** (use [x] to select). Please also set the reviewer to: **weather-on-the-web_project_team** and finally select an appropriate label.
 
 
-* The sub group will discuss pull requests and approved pull requests will be merged by the editors. The editors will also regenerate the HTML document to keep the AsciiDoc and HTML versions of the editors' draft in sync.
+* The sub-group will discuss pull requests. Approved pull requests will be merged by the editors. The editors will also regenerate the HTML document to keep the AsciiDoc and HTML versions of the editors' draft in sync.
+
+Non-contentious requests will be addressed here in Github, but if issues need discussing, this will be done in the regular OGC Met-Ocean Domain Working Group telcos organised through the OGC Portal using GoToMeeting and advertised via the OGC Met Ocean mailing list meteo.dwg@lists.opengeospatial.org .
+
+These telcos will also be used to report progress.
+
+Important or difficult issues will be discussed at face-to-face meetings of the Met Ocean Domain WG at the OGC quarterly Technical Conference. Remote access using GoToMeeting will also be available for these sessions.
 
 # How to submit pull requests
 This assumes that you are familiar with git and GitHub. GitHub offers training courses, for example, Introduction to GitHub.
